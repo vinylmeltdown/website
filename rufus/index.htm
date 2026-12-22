@@ -1,0 +1,249 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Rufus Guy Vermillion Rise - Land Acquisition</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: #f5f5f5;
+        color: #222;
+    }
+
+    h1 {
+        font-size: 1.7em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+        margin-bottom: 12px;
+    }
+
+    /* Image and clickable SVG overlay */
+    .map-container {
+        position: relative;
+        width: 100%;
+        max-width: 1000px;
+        aspect-ratio: 1000 / 680;
+        margin: 20px auto;
+    }
+
+    .map-container img,
+    .map-container svg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .map-container svg {
+        overflow: visible;
+    }
+
+    .parcel {
+        fill: white;
+        fill-opacity: 0;
+        stroke: transparent;
+        stroke-width: 3;
+        cursor: pointer;
+        transition: fill-opacity 0.2s, stroke 0.2s;
+    }
+
+    .parcel:hover,
+    .parcel:focus {
+        fill-opacity: 0.20;
+        stroke: white;
+        outline: none;
+    }
+
+    /* Navigation links */
+    .legend {
+        max-width: 1000px;
+        margin: 20px auto 35px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .legend a {
+        display: inline-block;
+        padding: 10px 16px;
+        background: #333;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    .legend a:hover {
+        background: #666;
+    }
+
+    /* Property sections */
+    .property {
+        max-width: 1000px;
+        margin: 35px auto;
+        padding: 20px;
+        background: white;
+        border-radius: 6px;
+        scroll-margin-top: 20px;
+    }
+
+    .property iframe {
+        width: 100%;
+        height: 800px;
+        border: 1px solid #777;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    hr {
+        margin: 30px 0;
+        border: 0;
+        border-top: 1px solid #ccc;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Rufus Guy Vermillion Rise - Land Acquisition</h1>
+
+<!-- INTERACTIVE PROPERTY MAP -->
+
+<div class="map-container">
+
+    <img src="Land8.jpg" alt="Vermillion Rise property map">
+
+    <svg viewBox="0 0 1000 680"
+         preserveAspectRatio="none"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <!-- M - Mega Center Site -->
+        <a href="#mega-center" aria-label="Mega Center Site">
+            <polygon class="parcel"
+                points="
+                207,340 299,340 299,378
+                323,378 323,478 285,508
+                285,568 231,568 231,600
+                110,600 110,508 207,508
+                "/>
+        </a>
+
+        <!-- BN - Broadway North -->
+        <a href="#broadway-north" aria-label="Broadway North">
+            <polygon class="parcel"
+                points="
+                365,235 613,235 613,400
+                367,400 367,345 365,345
+                "/>
+        </a>
+
+        <!-- BS - Broadway South -->
+        <a href="#broadway-south" aria-label="Broadway South">
+            <polygon class="parcel"
+                points="
+                368,400 566,400 566,520
+                400,520 400,612 367,612
+                "/>
+        </a>
+
+<!-- N - Northeast Site (orange parcel only) -->
+<a href="#northeast-site" aria-label="Northeast Site">
+    <polygon class="parcel"
+        points="
+        613,207
+        769,207
+        769,252
+        813,252
+        813,329
+        859,329
+        859,394
+        718,394
+        718,327
+        613,327
+        "/>
+</a>
+
+        <!-- H - IN-63 Highway Frontage -->
+        <a href="#highway-frontage" aria-label="IN-63 Highway Frontage">
+            <polygon class="parcel"
+                points="
+                856,400 900,400 906,680
+                840,680 840,530 856,530
+                "/>
+        </a>
+
+    </svg>
+
+</div>
+
+<!-- ALTERNATIVE TEXT NAVIGATION -->
+
+<div class="legend">
+    <a href="#mega-center">M - Mega Center</a>
+    <a href="#broadway-north">BN - Broadway North</a>
+    <a href="#broadway-south">BS - Broadway South</a>
+    <a href="#northeast-site">N - Northeast Site</a>
+    <a href="#highway-frontage">H - Highway Frontage</a>
+</div>
+
+<hr>
+
+<!-- PROPERTY INFORMATION -->
+
+<section class="property" id="mega-center">
+    <h2>M - Mega Center Site</h2>
+    <iframe
+        src="https://properties.zoomprospector.com/vermillionrise/property/Broadway-Avenue-future-extension-Newport-Indiana/D9D69CA4-234C-492E-9D55-FD33CC5B249A?embedded%5B0%5D=true&embedded%5B1%5D=true&lat=39.84720305626388&lng=-87.4552015&zoom=15#dropdown-trigger-7515605"
+        title="Mega Center Site"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="broadway-north">
+    <h2>BN - Broadway North VRMP</h2>
+    <iframe
+        src="https://properties.zoomprospector.com/vermillionrise/property/Broadway-Avenue-Newport-Indiana/8F33D5C2-C482-4497-8BBC-1B4589E1F010?embedded%5B0%5D=true&embedded%5B1%5D=true&lat=39.853882101764846&lng=-87.43825408597274&zoom=15#dropdown-trigger-7407087"
+        title="Broadway North"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="broadway-south">
+    <h2>BS - Broadway South</h2>
+    <iframe
+        src="https://properties.zoomprospector.com/vermillionrise/property/Broadway-Avenue-Newport-Indiana/1096E23E-031E-4A64-9922-99909EA59D38?embedded%5B0%5D=true&embedded%5B1%5D=true&lat=39.852757352961476&lng=-87.43446149738531&zoom=15#dropdown-trigger-7520407"
+        title="Broadway South"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="northeast-site">
+    <h2>N - Northeast Site VRMP</h2>
+    <iframe
+        src="https://properties.zoomprospector.com/vermillionrise/property/Broadway-Street-Newport-Indiana/A9095577-415A-4094-B092-FCB9E83F6110?embedded%5B0%5D=true&embedded%5B1%5D=true&lat=39.85854402515364&lng=-87.42042838889152&zoom=15#dropdown-trigger-7522123"
+        title="Northeast Site"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="highway-frontage">
+    <h2>H - IN-63 Highway Frontage</h2>
+    <iframe
+        src="https://properties.zoomprospector.com/vermillionrise/property/1051-W.-Indiana-Avenue-Hillsdale-Indiana/F6DFEB72-AD79-4034-BFE5-8C34ED5E15B4?embedded%5B0%5D=true&embedded%5B1%5D=true&lat=39.84655312148093&lng=-87.40834065874135&zoom=15#dropdown-trigger-7413201"
+        title="IN-63 Highway Frontage"
+        loading="lazy">
+    </iframe>
+</section>
+
+</body>
+</html>
