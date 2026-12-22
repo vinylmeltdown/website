@@ -1,0 +1,242 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Vermillion Rise - Land Acquisition</title>
+
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        margin: 20px;
+        background: #f5f5f5;
+        color: #222;
+    }
+
+    h1 {
+        font-size: 1.7em;
+    }
+
+    h2 {
+        font-size: 1.4em;
+        margin-bottom: 12px;
+    }
+
+    /* Image and clickable SVG overlay */
+    .map-container {
+        position: relative;
+        width: 100%;
+        max-width: 1000px;
+        aspect-ratio: 1000 / 680;
+        margin: 20px auto;
+    }
+
+    .map-container img,
+    .map-container svg {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+    .map-container svg {
+        overflow: visible;
+    }
+
+    .parcel {
+        fill: white;
+        fill-opacity: 0;
+        stroke: transparent;
+        stroke-width: 3;
+        cursor: pointer;
+        transition: fill-opacity 0.2s, stroke 0.2s;
+    }
+
+    .parcel:hover,
+    .parcel:focus {
+        fill-opacity: 0.20;
+        stroke: white;
+        outline: none;
+    }
+
+    /* Navigation links */
+    .legend {
+        max-width: 1000px;
+        margin: 20px auto 35px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .legend a {
+        display: inline-block;
+        padding: 10px 16px;
+        background: #333;
+        color: white;
+        text-decoration: none;
+        border-radius: 5px;
+        font-weight: bold;
+    }
+
+    .legend a:hover {
+        background: #666;
+    }
+
+    /* Property sections */
+    .property {
+        max-width: 1000px;
+        margin: 35px auto;
+        padding: 20px;
+        background: white;
+        border-radius: 6px;
+        scroll-margin-top: 20px;
+    }
+
+    .property iframe {
+        width: 100%;
+        height: 800px;
+        border: 1px solid #777;
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    hr {
+        margin: 30px 0;
+        border: 0;
+        border-top: 1px solid #ccc;
+    }
+</style>
+</head>
+
+<body>
+
+<h1>Vermillion Rise Mega Center Site</h1>
+
+<!-- INTERACTIVE PROPERTY MAP -->
+
+<div class="map-container">
+
+    <img src="Land8.jpg" alt="Vermillion Rise property map">
+
+    <svg viewBox="0 0 1000 680"
+         preserveAspectRatio="none"
+         xmlns="http://www.w3.org/2000/svg">
+
+        <!-- M - Mega Center Site -->
+        <a href="#mega-center" aria-label="Mega Center Site">
+            <polygon class="parcel"
+                points="
+                207,340 299,340 299,378
+                323,378 323,478 285,508
+                285,568 231,568 231,600
+                110,600 110,508 207,508
+                "/>
+        </a>
+
+        <!-- BN - Broadway North -->
+        <a href="#broadway-north" aria-label="Broadway North">
+            <polygon class="parcel"
+                points="
+                365,235 613,235 613,400
+                367,400 367,345 365,345
+                "/>
+        </a>
+
+        <!-- BS - Broadway South -->
+        <a href="#broadway-south" aria-label="Broadway South">
+            <polygon class="parcel"
+                points="
+                368,400 566,400 566,520
+                400,520 400,612 367,612
+                "/>
+        </a>
+
+        <!-- N - Northeast Site -->
+        <a href="#northeast-site" aria-label="Northeast Site">
+            <polygon class="parcel"
+                points="
+                614,105 870,105 870,59
+                901,59 910,400 718,400
+                718,328 613,328
+                "/>
+        </a>
+
+        <!-- H - IN-63 Highway Frontage -->
+        <a href="#highway-frontage" aria-label="IN-63 Highway Frontage">
+            <polygon class="parcel"
+                points="
+                856,400 900,400 906,680
+                840,680 840,530 856,530
+                "/>
+        </a>
+
+    </svg>
+
+</div>
+
+<!-- ALTERNATIVE TEXT NAVIGATION -->
+
+<div class="legend">
+    <a href="#mega-center">M - Mega Center</a>
+    <a href="#broadway-north">BN - Broadway North</a>
+    <a href="#broadway-south">BS - Broadway South</a>
+    <a href="#northeast-site">N - Northeast Site</a>
+    <a href="#highway-frontage">H - Highway Frontage</a>
+</div>
+
+<hr>
+
+<!-- PROPERTY INFORMATION -->
+
+<section class="property" id="mega-center">
+    <h2>M - Mega Center Site</h2>
+    <iframe
+        src="https://www.vermillionrise.com/available-properties/zoom-prospector-gis-properties-widget/?zpeptShare=aHR0cHM6Ly9wcm9wZXJ0aWVzLnpvb21wcm9zcGVjdG9yLmNvbS92ZXJtaWxsaW9ucmlzZS9wcm9wZXJ0eS9Ccm9hZHdheS1BdmVudWUtZnV0dXJlLWV4dGVuc2lvbi1OZXdwb3J0LUluZGlhbmEvRDlENjlDQTQtMjM0Qy00OTJFLTlENTUtRkQzM0NDNUIyNDlBP2VtYmVkZGVkPXRydWUmbGF0PTM5Ljg0NzIwMzA1NjI2Mzg4JmxuZz0tODcuNDU1MjAxNSZ6b29tPTE1"
+        title="Mega Center Site"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="broadway-north">
+    <h2>BN - Broadway North VRMP</h2>
+    <iframe
+        src="https://www.vermillionrise.com/available-properties/zoom-prospector-gis-properties-widget/?zpeptShare=aHR0cHM6Ly9wcm9wZXJ0aWVzLnpvb21wcm9zcGVjdG9yLmNvbS92ZXJtaWxsaW9ucmlzZS9wcm9wZXJ0eS9Ccm9hZHdheS1BdmVudWUtTmV3cG9ydC1JbmRpYW5hLzhGMzNENUMyLUM0ODItNDQ5Ny04QkJDLTFCNDU4OUUxRjAxMD9lbWJlZGRlZD10cnVlJmxhdD0zOS44NTM4ODIxMDE3NjQ4NDYmbG5nPS04Ny40MzgyNTQwODU5NzI3NCZ6b29tPTE1"
+        title="Broadway North"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="broadway-south">
+    <h2>BS - Broadway South</h2>
+    <iframe
+        src="https://www.vermillionrise.com/available-properties/zoom-prospector-gis-properties-widget/?zpeptShare=aHR0cHM6Ly9wcm9wZXJ0aWVzLnpvb21wcm9zcGVjdG9yLmNvbS92ZXJtaWxsaW9ucmlzZS9wcm9wZXJ0eS9Ccm9hZHdheS1BdmVudWUtTmV3cG9ydC1JbmRpYW5hLzEwOTZFMjNFLTAzMUUtNEE2NC05OTIyLTk5OTA5RUE1OUQzOD9lbWJlZGRlZD10cnVlJmxhdD0zOS44NTI3NTczNTI5NjE0NzYmbG5nPS04Ny40MzQ0NjE0OTczODUzMSZ6b29tPTE1"
+        title="Broadway South"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="northeast-site">
+    <h2>N - Northeast Site VRMP</h2>
+    <iframe
+        src="https://www.vermillionrise.com/available-properties/zoom-prospector-gis-properties-widget/?zpeptShare=aHR0cHM6Ly9wcm9wZXJ0aWVzLnpvb21wcm9zcGVjdG9yLmNvbS92ZXJtaWxsaW9ucmlzZS9wcm9wZXJ0eS9Ccm9hZHdheS1TdHJlZXQtTmV3cG9ydC1JbmRpYW5hL0E5MDk1NTc3LTQxNUEtNDA5NC1CMDkyLUZDQjlFODNGNjExMD9lbWJlZGRlZD10cnVlJmxhdD0zOS44NTg1NDQwMjUxNTM2NCZsbmc9LTg3LjQyMDQyODM4ODg5MTUyJnpvb209MTU%3D"
+        title="Northeast Site"
+        loading="lazy">
+    </iframe>
+</section>
+
+<section class="property" id="highway-frontage">
+    <h2>H - IN-63 Highway Frontage</h2>
+    <iframe
+        src="https://www.vermillionrise.com/available-properties/zoom-prospector-gis-properties-widget/?zpeptShare=aHR0cHM6Ly9wcm9wZXJ0aWVzLnpvb21wcm9zcGVjdG9yLmNvbS92ZXJtaWxsaW9ucmlzZS9wcm9wZXJ0eS8xMDUxLVcuLUluZGlhbmEtQXZlbnVlLUhpbGxzZGFsZS1JbmRpYW5hL0Y2REZFQjcyLUFENzktNDAzNC1CRkU1LThDMzRFRDVFMTVCND9lbWJlZGRlZD10cnVlJmxhdD0zOS44NDY1NTMxMjE0ODA5MyZsbmc9LTg3LjQwODM0MDY1ODc0MTM1Jnpvb209MTU%3D"
+        title="IN-63 Highway Frontage"
+        loading="lazy">
+    </iframe>
+</section>
+
+</body>
+</html>
